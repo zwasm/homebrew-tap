@@ -8,8 +8,8 @@ class Zwasm < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/zwasm/zwasm/releases/download/v2.12.1/zwasm-macos-aarch64.tar.gz"
-      sha256 "3d6c8df4683b685356312ea3400b7e1eaee51857f42a15b3f9d849f733d28fd9"
+      url "https://github.com/zwasm/zwasm/releases/download/v2.12.2/zwasm-macos-aarch64.tar.gz"
+      sha256 "b5043dfc5b9acccaa1fd21ef7c94b18a1df8525b21a88ba895b71700674fd816"
     end
 
     # Deliberate duplicate, and not a candidate for cleanup. Homebrew resolves
@@ -21,19 +21,19 @@ class Zwasm < Formula
     # `on_macos` to avoid repeating it fails `brew style`:
     # FormulaAudit/ComponentsOrder allows url only inside on_arm / on_intel.
     on_intel do
-      url "https://github.com/zwasm/zwasm/releases/download/v2.12.1/zwasm-macos-aarch64.tar.gz"
-      sha256 "3d6c8df4683b685356312ea3400b7e1eaee51857f42a15b3f9d849f733d28fd9"
+      url "https://github.com/zwasm/zwasm/releases/download/v2.12.2/zwasm-macos-aarch64.tar.gz"
+      sha256 "b5043dfc5b9acccaa1fd21ef7c94b18a1df8525b21a88ba895b71700674fd816"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/zwasm/zwasm/releases/download/v2.12.1/zwasm-linux-x86_64.tar.gz"
-      sha256 "a7bcc320fe4080975bf060302841544d865a4c02ac1dc6b0913fa635c70e86bd"
+      url "https://github.com/zwasm/zwasm/releases/download/v2.12.2/zwasm-linux-x86_64.tar.gz"
+      sha256 "0edbf2b8e1e5214b41bd3a757ec753386f17d33f3fbf596d10dc4ccd333aff17"
     end
     on_arm do
-      url "https://github.com/zwasm/zwasm/releases/download/v2.12.1/zwasm-linux-aarch64.tar.gz"
-      sha256 "6b36cd6212dd4ce8f823dc6805ecbee92622e383ba4a194118a0daa8c8592609"
+      url "https://github.com/zwasm/zwasm/releases/download/v2.12.2/zwasm-linux-aarch64.tar.gz"
+      sha256 "1553a7abb8a0096c05f41060c916b5e3f31d79573d33c19a521f4e2ce33af2fe"
     end
   end
 
